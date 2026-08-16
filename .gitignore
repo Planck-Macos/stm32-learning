@@ -1,0 +1,49 @@
+# ===== Keil MDK 构建产物 =====
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.htm
+*.lst
+*.map
+*.lnp
+*.sct
+*.bak
+*.ddk
+*.edk
+*.mpf
+*.mpj
+*.obj
+*.omf
+*.plg
+*.rpt
+*.tmp
+*.__i
+*.tra
+
+# ===== Keil 个人配置（含 Windows 用户名，不应公开）=====
+*.uvguix*
+*.uvoptx
+JLinkLog.txt
+
+# ===== IDE / 编辑器 =====
+.vscode/
+
+# ===== STM32CubeMX 缓存 =====
+.mxproject
+
+# ===== CubeMX 附带的 CMSIS DSP 库（所有实验均未使用）=====
+**/Drivers/CMSIS/DSP/
+
+# ===== 无扩展名的 ELF 编译产物 =====
+05定时器+PWM+DHT11/04.Timer/MDK-ARM/04.Timer/04.Timer
+
+# ===== 不对外公开的文件夹（/ 开头表示仅匹配仓库根目录，避免误伤同名子目录）=====
+/FileZilla FTP Client/
+/Project/
+/stm32模板-JKD/
